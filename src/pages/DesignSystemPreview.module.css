@@ -1,0 +1,19 @@
+.preview { min-width: 0; background: var(--color-page); }
+.previewHeader { position: sticky; top: 0; z-index: var(--z-index-sticky); border-bottom: 1px solid var(--color-border); background: rgb(248 244 237 / 96%); }
+.previewHeaderInner { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.previewContent { display: grid; gap: var(--space-10); padding-block: var(--space-8); }
+.section { display: grid; gap: var(--space-4); }
+.swatches { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.swatch { min-height: 112px; border: 1px solid var(--color-border); border-radius: var(--radius-medium); padding: var(--space-3); }
+.typeShowcase { display: grid; gap: var(--space-4); }
+.editorial { font-family: var(--font-serif); }
+.controlGrid { display: grid; gap: var(--space-4); }
+.demoGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.adminGrid { display: grid; gap: var(--space-4); }
+.previewBox { min-height: 220px; }
+@media (min-width: 640px) {
+  .swatches { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .controlGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .demoGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .adminGrid { grid-template-columns: 1fr 1fr; }
+}

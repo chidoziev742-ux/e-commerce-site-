@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125">
+  <rect width="900" height="1125" fill="#DCCBB9"/>
+  <rect x="325" y="410" width="250" height="250" rx="125" fill="#F8F4ED"/>
+  <path d="M450 500l56 56-56 56-56-56z" fill="#A58B5D"/>
+  <text x="450" y="760" text-anchor="middle" font-family="Georgia,serif" font-size="44" fill="#24211F">Velora</text>
+  <text x="450" y="820" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#615D58">Fictional product image</text>
+</svg>
